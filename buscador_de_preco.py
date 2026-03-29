@@ -16,6 +16,8 @@ busca = input("digite sua busca: ")
 input_box.send_keys(busca)
 input_box.send_keys(Keys.ENTER)
 
+promo = driver.find_elements(By.CLASS_NAME, 'poly-price__current')
+
 
 
 
